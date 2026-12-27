@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#e31e24">
+<title>TOP SERVICE — Атырау</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">TS</span><div><b>TOP SERVICE</b><small>Атырау қаласы</small></div></div>
+  <button class="lang" id="lang">ҚАЗ ▾</button>
+</header>
+<main>
+  <div class="hello"><div><small>Қош келдіңіз!</small><h1>Барлығы бір жерде</h1></div><span class="city">📍 Атырау</span></div>
+  <label class="search">⌕ <input id="search" placeholder="Тауар, қызмет немесе хабарландыру іздеу"></label>
+  <section class="hero"><div><small>TOP SERVICE</small><h2>Атыраудың онлайн платформасы</h2><p>Сатып ал · Сат · Қызмет тап</p></div><div class="hero-icon">✦</div></section>
+  <h3>Бөлімдер</h3>
+  <section class="grid">
+    <button class="tile" data-cat="Маркетплейс"><i>🛍️</i><b>Маркетплейс</b></button>
+    <button class="tile" data-cat="Автокөліктер"><i>🚗</i><b>Автокөліктер</b></button>
+    <button class="tile" data-cat="Жылжымайтын мүлік"><i>🏠</i><b>Жылжымайтын мүлік</b></button>
+    <button class="tile" data-cat="Қызметтер"><i>🛠️</i><b>Қызметтер</b></button>
+    <button class="tile" data-cat="Такси және жеткізу"><i>🚕</i><b>Такси және жеткізу</b></button>
+    <button class="tile" data-cat="Қонақүйлер"><i>🏨</i><b>Қонақүйлер</b></button>
+    <button class="tile" data-cat="Жалға беру"><i>🔑</i><b>Жалға беру</b></button>
+    <button class="tile" data-cat="Қала жаңалықтары"><i>📰</i><b>Қала жаңалықтары</b></button>
+  </section>
+  <section class="info-row">
+    <article><small>Ауа райы · Атырау</small><strong>🌤️ + — °C</strong><span>Ауа райы сервисі қосылады</span></article>
+    <article><small>Валюта бағамы</small><strong>💱 KZT</strong><span>Бағам сервисі қосылады</span></article>
+  </section>
+  <div class="section-head"><h3>Жаңа хабарландырулар</h3><a href="#" id="all">Барлығы</a></div>
+  <div class="empty"><div>📦</div><b>Әзірге хабарландыру жоқ</b><p>Алғашқы тауарды немесе қызметті жариялаңыз.</p></div>
+  <button class="primary" id="add">＋ Хабарландыру қосу</button>
+</main>
+<nav class="bottom"><button class="active">⌂<small>Басты бет</small></button><button>▦<small>Каталог</small></button><button id="addNav">＋<small>Қосу</small></button><button>♡<small>Таңдаулы</small></button><button>☻<small>Профиль</small></button></nav>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
