@@ -1,0 +1,10 @@
+{
+  "name": "TOP SERVICE Қазақстан",
+  "short_name": "TOP SERVICE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#d71920",
+  "description": "Қазақстан қалаларындағы тауарлар мен қызметтер платформасы",
+  "icons": []
+}

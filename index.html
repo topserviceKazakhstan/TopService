@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#d71920">
+  <title>TOP SERVICE</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TOP SERVICE басты беті"><span>TOP</span> SERVICE</a>
+    <button id="cityButton" class="city-button">📍 Атырау ▾</button>
+    <button id="loginButton" class="login-button">Кіру</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">БІР ПЛАТФОРМА — БАРЛЫҚ ҚЫЗМЕТ</p>
+        <h1>Іздегеніңіздің бәрі осында</h1>
+        <p>Қазақстанның қалаларындағы тауарлар мен қызметтер.</p>
+      </div>
+      <label class="search">
+        <span>⌕</span>
+        <input id="searchInput" placeholder="Тауар, қызмет немесе қала іздеу">
+        <button id="searchButton">Іздеу</button>
+      </label>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><h2>Бөлімдер</h2><span>Барлық Қазақстан бойынша</span></div>
+      <div id="categories" class="category-grid"></div>
+    </section>
+
+    <section class="section info-grid">
+      <article class="info-card">
+        <div class="info-title"><span>📰</span><h2>Қала жаңалықтары</h2></div>
+        <p id="newsStatus">Қала жаңалықтары дереккөздер қосылғанда автоматты жаңарады.</p>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ашу ↗</a>
+      </article>
+      <article class="info-card">
+        <div class="info-title"><span>💱</span><h2>Валюта курсы</h2></div>
+        <p id="currencyStatus">Курс дерегін жүктеу...</p>
+        <small>Анықтамалық курс. Айырбастау пунктіндегі нақты курс өзгеше болуы мүмкін.</small>
+      </article>
+      <article class="info-card">
+        <div class="info-title"><span>🌤</span><h2>Ауа райы</h2></div>
+        <p id="weatherStatus">Ауа райын жүктеу...</p>
+        <small>Дерек Open-Meteo сервисінен алынады.</small>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2 id="listingHeading">Таңдаулы жарнамалар</h2>
+        <button id="addListingButton" class="outline-button">＋ Жарнама қосу</button>
+      </div>
+      <div id="listings" class="listing-grid"></div>
+      <p id="emptyState" class="empty hidden">Бұл бөлімде әзірге жарнама жоқ.</p>
+    </section>
+
+    <section class="section join-card">
+      <div><h2>Өз тауарыңызды немесе қызметіңізді жарнамалаңыз</h2><p>Кәсіпкер ретінде тіркеліп, жарнамаңызды орналастырыңыз.</p></div>
+      <a class="primary-link" href="https://wa.me/77752757063?text=TOP%20SERVICE%20платформасына%20тіркелгім%20келеді" target="_blank" rel="noopener">Әкімшімен байланысу</a>
+    </section>
+  </main>
+
+  <footer>© TOP SERVICE · Қазақстан бойынша қызметтер платформасы</footer>
+
+  <dialog id="cityDialog" class="dialog">
+    <form method="dialog" class="dialog-head"><h2>Қаланы таңдаңыз</h2><button aria-label="Жабу">✕</button></form>
+    <input id="citySearch" class="dialog-input" placeholder="Қаланы іздеу">
+    <div id="cityList" class="city-list"></div>
+  </dialog>
+
+  <dialog id="loginDialog" class="dialog">
+    <form method="dialog" class="dialog-head"><h2>Кіру</h2><button aria-label="Жабу">✕</button></form>
+    <p>Telegram арқылы кіріңіз немесе WhatsApp-қа хабарласыңыз.</p>
+    <a class="primary-link full" href="https://t.me/TopServiceKazakhstanBot" target="_blank" rel="noopener">Telegram-да ашу</a>
+    <a class="outline-link full" href="https://wa.me/77752757063" target="_blank" rel="noopener">WhatsApp арқылы байланысу</a>
+  </dialog>
+
+  <dialog id="listingDialog" class="dialog">
+    <form method="dialog" class="dialog-head"><h2>Жарнама қосу</h2><button aria-label="Жабу">✕</button></form>
+    <p class="notice">Бұл бастапқы нұсқа. Жарнамаларды барлық құрылғыда сақтау үшін серверді іске қосып, кәсіпкер аккаунттарын қосу қажет.</p>
+    <label>Атауы<input id="newTitle" class="dialog-input" placeholder="Мысалы: Автокөлік жөндеу"></label>
+    <label>Бағасы<input id="newPrice" class="dialog-input" placeholder="Бағасы немесе келісімді"></label>
+    <label>Сипаттамасы<textarea id="newDescription" class="dialog-input" rows="3"></textarea></label>
+    <button id="sendListing" class="primary-link full">WhatsApp арқылы жіберу</button>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>
